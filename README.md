@@ -66,6 +66,10 @@ The initial llama.cpp adapter deliberately uses the external `llama-server` proc
 - idempotent install/uninstall behavior with external Ollama/model protection
 - automated Linux amd64/arm64 GitHub releases with SHA-256 sums and Zenodo archival support
 
+## Privacy and deployment
+
+See [privacy and data-flow contract](docs/PRIVACY.md) for the application/backend boundary, operator responsibilities, log minimization, and local versus configured remote processing. The Runtime is not a substitute for the calling application's deployment-specific privacy notice.
+
 ## Run locally
 
 ```bash

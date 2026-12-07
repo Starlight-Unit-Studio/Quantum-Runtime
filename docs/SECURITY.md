@@ -19,6 +19,10 @@ Quantum Runtime receives model prompts, images, documents encoded in requests an
 - upstream credentials embedded in URLs are rejected
 - no model output is executed as a command
 
+## Privacy boundary
+
+See [privacy and data-flow contract](PRIVACY.md) for current request/log behavior, remote backend and proxy review, retention and operator responsibilities. The access-log contract does not cover all backend, proxy or error logs.
+
 ## Deployment rules
 
 1. Keep the service loopback-only unless remote access is intentionally designed.
